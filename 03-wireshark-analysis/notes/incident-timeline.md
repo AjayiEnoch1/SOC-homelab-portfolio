@@ -3,8 +3,8 @@
 ## Scope
 - **Capture Interface:** `<e.g., eth0 / vboxnet0>`
 - **Duration:** `<e.g., 5 minutes>`
-- **Source Host:** `<192.168.56.x>`
-- **Target Host:** `<192.168.56.y>`
+- **Source Host:** `<10.0.2.15>`
+- **Target Host:** `<192.168.43.71>`
 
 ## Event Timeline
 

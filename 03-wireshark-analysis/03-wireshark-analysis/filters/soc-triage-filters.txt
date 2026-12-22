@@ -1,0 +1,18 @@
+#--- DNS Triage ---
+dns
+dns.qry.type == 16                  # TXT queries (often checked for tunneling/C2)
+dns.flags.rcode == 3                # NXDOMAIN responses (potential DGA/recon)
+
+# --- HTTP Inspection ---
+http.request
+http.request.method == "POST"
+http.response.code >= 400           # Client/Server errors (401, 403, 404, 500)
+
+# --- TCP Scanning & Handshakes ---
+tcp.flags.syn == 1 && tcp.flags.ack == 0   # Initial SYN packets (scan bursts)
+tcp.flags.reset == 1                       # RST packets (closed ports / teardowns)
+tcp.analysis.retransmission                # Dropped/congested packets
+
+# --- Host / Conversation Isolation ---
+# Replace with your isolated lab IP
+ip.addr == 192.168.56.101

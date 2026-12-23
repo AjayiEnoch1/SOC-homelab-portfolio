@@ -37,5 +37,11 @@
 ![DNS Query and NXDOMAIN Capture](../screenshots/dns-query-anomaly.png)
 ![TCP SYN Scan Stream](../screenshots/syn-scan-stream.png)
 
+## Key Takeaways
+- **Display filters cut triage time:** Using targeted filters like `dns.flags.rcode == 3` and `tcp.flags.syn == 1 && tcp.flags.ack == 0` immediately isolated anomalous DNS lookups and connection initiations from background noise.
+- **Timezone normalization matters:** Always switch Wireshark to **UTC** (`View → Time Display Format → UTC Date and Time of Day`) before documenting timelines so packet timestamps align cleanly with SIEM, firewall, and host logs.
+- **Dual-stack awareness:** Observing outbound port `80` `SYN` packets across both IPv4 (`10.0.2.15`) and IPv6 (`fd17:...`) highlighted the importance of monitoring both stacks during investigations.
+- **Context prevents false positives:** Packet captures alone show *what* happened on the wire, but correlating them with endpoint process logs confirms *whether* the activity was authorized testing or malicious reconnaissance.
+  
 ## Status
 Completed

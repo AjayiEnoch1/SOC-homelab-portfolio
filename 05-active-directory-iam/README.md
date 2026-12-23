@@ -1,1 +1,2 @@
-
+## Overview
+Active Directory is Microsoft's directory service that centralizes identity, authentication, and policy management for users, groups, and machines across an organization's network. Least privilege matters because giving accounts only the minimum access required for their role shrinks the blast radius if credentials are stolen or misused. In a SOC context, it also makes privilege creep and lateral movement much easier to spot during audits and investigations.

@@ -35,7 +35,7 @@
 - **Likely Activity:** Controlled DNS baseline vs. `NXDOMAIN` anomaly test, followed by outbound HTTP (port 80) TCP `SYN` connection initiations over IPv4 and IPv6.
 - **Evidence:** Screenshots saved under `../screenshots/`:
 ![DNS Query and NXDOMAIN Capture](../screenshots/dns-query-anomaly.png)
-  - `dns-query-anomaly.png`
 ![TCP SYN Scan Stream](../screenshots/syn-scan-stream.png)
-  - `syn-scan-stream.png`
-- **Recommended Next Step:** Correlate outbound port 80 `SYN` bursts against host/process logs (e.g., `curl` or browser activity) and confirm whether `NXDOMAIN` queries originated from authorized testing or automated recon.
+
+## Status
+Completed
